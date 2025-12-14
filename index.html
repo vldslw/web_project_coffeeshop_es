@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <title>Triple Espresso</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="favicon.ico" />
+    <link rel="stylesheet" href="./styles/index.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@100..900&family=Noto+Serif:ital,wght@0,100..900;1,100..900&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body class="page">
+    <header class="header">
+      <nav class="nav">
+        <img
+          src="./images/logo_coffeeshop_dark.svg"
+          alt="Triple Espresso Logo"
+          class="nav__logo"
+        />
+        <!-- Putting navigation links in a list is supposed to be the best practice of writing the semantic code since it allows screen readers to pause between each link instead of reading all the links as a sentence. -->
+        <ul class="nav__links">
+          <li>
+            <a class="nav__link" href="#reservation">Reservar una mesa</a>
+          </li>
+          <li>
+            <a class="nav__link" href="#footer">Contactos</a>
+          </li>
+        </ul>
+      </nav>
+      <h1 class="header__title">
+        <span class="header__span-accent">Café de especialidad</span>
+        en Triple Espresso
+      </h1>
+      <p class="header__description">
+        ¡Te damos la bienvenida a nuestra zona de estudio! Aquí tenemos café
+        para darte energía y motivar tu creatividad.
+      </p>
+      <img
+        src="./images/inside_coffee_shop.png"
+        alt="Illustration 'Inside the coffee shop'"
+        class="header__image"
+      />
+      <div class="header__info">
+        <div class="header__hours">
+          <p class="header__text">Horario:</p>
+          <p class="header__text">Lunes a Viernes (de 10:00h a 19:00h)</p>
+          <p class="header__text">Sábados y Domingos (de 11:00h a 18:00h)</p>
+        </div>
+        <p class="header__text">
+          Avenida del Éxito 200, Ciudad Triple Espresso
+        </p>
+      </div>
+    </header>
+    <main class="content">
+      <section class="reservation"></section>
+    </main>
+    <footer class="footer"></footer>
+  </body>
+</html>
